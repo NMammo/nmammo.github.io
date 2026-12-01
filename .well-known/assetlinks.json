@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nmammo.saladelleprove",
+        "sha256_cert_fingerprints": ["33:6D:50:B8:EA:25:DC:CC:EE:A4:54:D9:D6:0C:8A:66:0A:7A:A9:E1:1B:E3:E2:1E:60:B9:A2:FC:B5:2C:7B:B1"]
+      }
+    }]
